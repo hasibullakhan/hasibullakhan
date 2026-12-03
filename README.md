@@ -1,8 +1,10 @@
 # Hasibulla Khan
 
-**Independent Android app builder · Building TeleNest**
+**Hobbyist app builder · AI-powered development · Ragusa, Italy**
 
-I build Android apps as independent projects. With TeleNest, I work on the whole experience, from browsing files and managing transfers to publishing APK releases and writing setup guides.
+I build apps for fun, and AI is part of every step. I bring the ideas, decide what the app should do, and use AI to turn those ideas into working software. I use it throughout the process, from sketching the design and generating code to debugging, testing, and preparing releases.
+
+TeleNest is my main project. It's an open-source Android app that gives Telegram storage a familiar drive-style interface. I also built its download site and a multilingual setup guide to help people get started.
 
 ## Featured projects
 
