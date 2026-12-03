@@ -1,25 +1,34 @@
 # Hasibulla Khan
 
-**Hobbyist app builder · AI-powered development · Ragusa, Italy**
+**Hobbyist app builder · Building with AI from idea to release · Ragusa, Italy**
 
-I build apps for fun, and AI is part of every step. I bring the ideas, decide what the app should do, and use AI to turn those ideas into working software. I use it throughout the process, from sketching the design and generating code to debugging, testing, and preparing releases.
+I build apps for fun. I choose the problems to solve and make the product decisions, and I use AI throughout development, from planning and design to writing code, debugging, testing, and publishing.
 
-TeleNest is my main project. It's an open-source Android app that gives Telegram storage a familiar drive-style interface. I also built its download site and a multilingual setup guide to help people get started.
+[TeleNest website](https://telenest.hasibulla.live/) · [Latest Android APK](https://github.com/hasibullakhan/TeleNest/releases/latest) · [Login tutorial](https://tutorial.hasibulla.live/)
 
 ## Featured projects
 
-| Project | What it does | Links |
+| Project | What it does | Explore |
 | --- | --- | --- |
-| [TeleNest](https://github.com/hasibullakhan/TeleNest) | An open-source Android app that gives Telegram storage a drive-style interface with folders, search, file previews, background transfers, and an encrypted vault. | [Download site](https://telenest.hasibulla.live/) · [Latest APK release](https://github.com/hasibullakhan/TeleNest/releases/latest) |
-| [TeleNest Tutorial](https://github.com/hasibullakhan/TeleNest-Tutorial) | A multilingual web guide that walks new users through getting their Telegram API credentials and signing in to TeleNest. | [Live guide](https://tutorial.hasibulla.live/) |
+| [**TeleNest**](https://github.com/hasibullakhan/TeleNest) | An open-source Android app that gives Telegram storage a drive-style interface. It supports folders, search, file previews, background transfers, and an encrypted vault. | [Download site](https://telenest.hasibulla.live/) · [Releases and changelogs](https://github.com/hasibullakhan/TeleNest/releases) |
+| [**TeleNest Tutorial**](https://github.com/hasibullakhan/TeleNest-Tutorial) | A multilingual web guide that walks new users through getting their Telegram API credentials and signing in to TeleNest. | [Live tutorial](https://tutorial.hasibulla.live/) |
 
-## Technologies used in these projects
+## How I build with AI
 
-- **Android** — Kotlin, Jetpack Compose, and Material 3
-- **Telegram integration** — TDLib and MTProto
-- **Background work and media** — WorkManager and Media3
-- **Publishing and documentation** — GitHub Actions, GitHub Releases, GitHub Pages, and HTML, CSS, and JavaScript
+1. **Plan** — I define what the app should do and use AI to sketch user flows and explore implementation options.
+2. **Build** — I use AI to create and revise the interface and code, working through one feature at a time.
+3. **Test and release** — I use AI to help investigate bugs, check changes, write release notes, and document the app for users.
 
-## Feedback
+## Tools and technologies in my projects
 
-If you find a bug or have an idea for TeleNest, [open an issue](https://github.com/hasibullakhan/TeleNest/issues). For bug reports, include the app version, Android version, and steps to reproduce it.
+| Area | Technologies |
+| --- | --- |
+| Android and UI | Kotlin · Jetpack Compose · Material 3 |
+| Telegram integration | TDLib · MTProto |
+| Background work and media | WorkManager · Media3 |
+| Web | HTML · CSS · JavaScript |
+| Publishing | GitHub Actions · GitHub Releases · GitHub Pages |
+
+## Get involved
+
+Have an idea or found a bug? [Open a TeleNest issue](https://github.com/hasibullakhan/TeleNest/issues). For a bug report, include the app version, Android version, and steps to reproduce it. If you're setting up the app for the first time, start with the [login tutorial](https://tutorial.hasibulla.live/).
