@@ -6,14 +6,14 @@ I build apps for fun. I choose the problems to solve and make the product decisi
 
 [![TeleNest latest release](https://img.shields.io/github/v/release/hasibullakhan/TeleNest?label=TeleNest%20release&color=0369a1)](https://github.com/hasibullakhan/TeleNest/releases/latest) [![TeleNest MIT license](https://img.shields.io/badge/license-MIT-15803d)](https://github.com/hasibullakhan/TeleNest/blob/main/LICENSE)
 
-[Visit TeleNest](https://telenest.hasibulla.live/) · [Download the APK](https://github.com/hasibullakhan/TeleNest/releases/latest) · [Setup in English](https://tutorial.hasibulla.live/?lang=en) · [বাংলা সেটআপ গাইড](https://tutorial.hasibulla.live/?lang=bn)
+[Visit TeleNest](https://telenest.cloud/) · [Download the APK](https://github.com/hasibullakhan/TeleNest/releases/latest) · [Setup in English](https://tutorial.telenest.cloud/?lang=en) · [বাংলা সেটআপ গাইড](https://tutorial.telenest.cloud/?lang=bn)
 
 ## Featured projects
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| [**TeleNest**](https://github.com/hasibullakhan/TeleNest) | An open-source Android app that turns your own Telegram account into a drive, a photo and video backup, and an end-to-end encrypted vault. No middleman server, no ads, free. | [Download site](https://telenest.hasibulla.live/) · [Releases and changelogs](https://github.com/hasibullakhan/TeleNest/releases) |
-| [**TeleNest Tutorial**](https://github.com/hasibullakhan/TeleNest-Tutorial) | A multilingual web guide that walks new users through getting their Telegram API credentials and signing in to TeleNest. | [Live tutorial](https://tutorial.hasibulla.live/) |
+| [**TeleNest**](https://github.com/hasibullakhan/TeleNest) | An open-source Android app that turns your own Telegram account into a drive, a photo and video backup, and an end-to-end encrypted vault. No middleman server, no ads, free. | [Download site](https://telenest.cloud/) · [Releases and changelogs](https://github.com/hasibullakhan/TeleNest/releases) |
+| [**TeleNest Tutorial**](https://github.com/hasibullakhan/TeleNest-Tutorial) | A multilingual web guide that walks new users through getting their Telegram API credentials and signing in to TeleNest. | [Live tutorial](https://tutorial.telenest.cloud/) |
 
 ### Inside TeleNest
 
