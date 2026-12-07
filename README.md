@@ -12,14 +12,14 @@ I build apps for fun. I choose the problems to solve and make the product decisi
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| [**TeleNest**](https://github.com/hasibullakhan/TeleNest) | An open-source Android app that gives Telegram storage a drive-style interface. It supports folders, search, file previews, background transfers, and an encrypted vault. | [Download site](https://telenest.hasibulla.live/) · [Releases and changelogs](https://github.com/hasibullakhan/TeleNest/releases) |
+| [**TeleNest**](https://github.com/hasibullakhan/TeleNest) | An open-source Android app that turns your own Telegram account into a drive, a photo and video backup, and an end-to-end encrypted vault. No middleman server, no ads, free. | [Download site](https://telenest.hasibulla.live/) · [Releases and changelogs](https://github.com/hasibullakhan/TeleNest/releases) |
 | [**TeleNest Tutorial**](https://github.com/hasibullakhan/TeleNest-Tutorial) | A multilingual web guide that walks new users through getting their Telegram API credentials and signing in to TeleNest. | [Live tutorial](https://tutorial.hasibulla.live/) |
 
 ### Inside TeleNest
 
-- **Browse files** with nested folders, search, and built-in previews for common file types.
-- **Manage transfers** with background uploads and downloads, plus automatic folder sync.
-- **Protect sensitive files** in the encrypted vault.
+- **Drive:** nested folders, search, stars, trash, sharp previews for photos, videos and PDFs, and background uploads and downloads. Files over 2 GB are split automatically.
+- **Gallery backup:** your phone's photos and videos saved in original quality, with Wi-Fi and charging rules. It never deletes anything from your phone.
+- **Vault:** files encrypted on your phone (AES-256-GCM) with a password and a recovery code.
 
 ## How I build with AI
 
