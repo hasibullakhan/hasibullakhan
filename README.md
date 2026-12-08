@@ -4,18 +4,18 @@
 
 I build apps for fun. I choose the problems to solve and make the product decisions, and I use AI throughout development, from planning and design to writing code, debugging, testing, and publishing.
 
-[![TeleNest latest release](https://img.shields.io/github/v/release/hasibullakhan/TeleNest?label=TeleNest%20release&color=0369a1)](https://github.com/hasibullakhan/TeleNest/releases/latest) [![TeleNest MIT license](https://img.shields.io/badge/license-MIT-15803d)](https://github.com/hasibullakhan/TeleNest/blob/main/LICENSE)
+[![TeleEndless latest release](https://img.shields.io/github/v/release/hasibullakhan/TeleEndless?label=TeleEndless%20release&color=0369a1)](https://github.com/hasibullakhan/TeleEndless/releases/latest) [![TeleEndless MIT license](https://img.shields.io/badge/license-MIT-15803d)](https://github.com/hasibullakhan/TeleEndless/blob/main/LICENSE)
 
-[Visit TeleNest](https://telenest.cloud/) · [Download the APK](https://github.com/hasibullakhan/TeleNest/releases/latest) · [Setup in English](https://tutorial.telenest.cloud/?lang=en) · [বাংলা সেটআপ গাইড](https://tutorial.telenest.cloud/?lang=bn)
+[Visit TeleEndless](https://teleendless.com/) · [Download the APK](https://github.com/hasibullakhan/TeleEndless/releases/latest) · [Setup in English](https://tutorial.teleendless.com/?lang=en) · [বাংলা সেটআপ গাইড](https://tutorial.teleendless.com/?lang=bn)
 
 ## Featured projects
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| [**TeleNest**](https://github.com/hasibullakhan/TeleNest) | An open-source Android app that turns your own Telegram account into a drive, a photo and video backup, and an end-to-end encrypted vault. No middleman server, no ads, free. | [Download site](https://telenest.cloud/) · [Releases and changelogs](https://github.com/hasibullakhan/TeleNest/releases) |
-| [**TeleNest Tutorial**](https://github.com/hasibullakhan/TeleNest-Tutorial) | A multilingual web guide that walks new users through getting their Telegram API credentials and signing in to TeleNest. | [Live tutorial](https://tutorial.telenest.cloud/) |
+| [**TeleEndless**](https://github.com/hasibullakhan/TeleEndless) | An open-source Android app that turns your own Telegram account into a drive, a photo and video backup, and an end-to-end encrypted vault. No middleman server, no ads, free. | [Download site](https://teleendless.com/) · [Releases and changelogs](https://github.com/hasibullakhan/TeleEndless/releases) |
+| [**TeleEndless Tutorial**](https://github.com/hasibullakhan/TeleEndless-Tutorial) | A multilingual web guide that walks new users through getting their Telegram API credentials and signing in to TeleEndless. | [Live tutorial](https://tutorial.teleendless.com/) |
 
-### Inside TeleNest
+### Inside TeleEndless
 
 - **Drive:** nested folders, search, stars, trash, sharp previews for photos, videos and PDFs, and background uploads and downloads. Files over 2 GB are split automatically.
 - **Gallery backup:** your phone's photos and videos saved in original quality, with Wi-Fi and charging rules. It never deletes anything from your phone.
@@ -39,6 +39,6 @@ I build apps for fun. I choose the problems to solve and make the product decisi
 
 ## Get involved
 
-- [Report a bug or suggest a feature](https://github.com/hasibullakhan/TeleNest/issues). For bugs, include the app version, Android version, and steps to reproduce it.
-- [Browse the source and build instructions](https://github.com/hasibullakhan/TeleNest#readme) if you want to explore the Android project or contribute.
-- [Suggest a tutorial correction](https://github.com/hasibullakhan/TeleNest-Tutorial/issues) if a setup step or translation needs updating.
+- [Report a bug or suggest a feature](https://github.com/hasibullakhan/TeleEndless/issues). For bugs, include the app version, Android version, and steps to reproduce it.
+- [Browse the source and build instructions](https://github.com/hasibullakhan/TeleEndless#readme) if you want to explore the Android project or contribute.
+- [Suggest a tutorial correction](https://github.com/hasibullakhan/TeleEndless-Tutorial/issues) if a setup step or translation needs updating.
